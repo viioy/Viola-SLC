@@ -16,7 +16,7 @@
   <!-- Chart.js for Interactive EASE & Common Assessment Graphs -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-  <!-- Canvas Confetti for Fun Interactive Celebrations -->
+  <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
 
   <!-- Lucide Icons -->
@@ -152,7 +152,6 @@
       animation: floatSlow 6s ease-in-out 1.5s infinite;
     }
 
-    /* Sticker Badge Styling */
     .cute-sticker {
       transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.25s ease;
       cursor: pointer;
@@ -165,7 +164,6 @@
       transform: scale(0.95);
     }
 
-    /* Medal Card Shimmer */
     .medal-shine {
       position: relative;
       overflow: hidden;
@@ -191,7 +189,6 @@
       left: 130%;
     }
 
-    /* Custom Scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
       height: 8px;
@@ -213,7 +210,6 @@
   <!-- Top Navigation Bar -->
   <header class="sticky top-0 z-50 h-[68px] bg-burgundy/95 backdrop-blur-md border-b border-burgundy-border text-cream px-4 md:px-8 flex items-center justify-between shadow-lg">
     <div class="flex items-center gap-3">
-      <!-- Mini Hibiscus SVG -->
       <svg class="w-8 h-8 text-hibiscus shrink-0" viewBox="0 0 100 100" fill="none">
         <path d="M50 48 C35 20, 10 25, 18 48 C5 62, 25 85, 45 70 C50 92, 78 88, 74 65 C94 62, 92 32, 68 38 C72 15, 48 12, 50 48 Z" fill="#E04A32"/>
         <circle cx="50" cy="50" r="8" fill="#8C1D13"/>
@@ -227,7 +223,6 @@
       </div>
     </div>
 
-    <!-- Navigation Links (Scroll Mode) -->
     <nav id="desktopNav" class="hidden lg:flex items-center gap-5 text-sm font-medium text-cream/85">
       <a href="#slide-1" onclick="goToSlide(0)" class="hover:text-blush transition">Cover</a>
       <a href="#slide-2" onclick="goToSlide(1)" class="hover:text-blush transition">Agenda</a>
@@ -239,9 +234,8 @@
       <a href="#slide-8" onclick="goToSlide(7)" class="hover:text-blush transition">Goals & Parents</a>
     </nav>
 
-    <!-- Mode & Photo Manager Controls -->
     <div class="flex items-center gap-2">
-      <button onclick="openPhotoModal()" class="flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-full bg-burgundy-light hover:bg-hibiscus text-cream border border-blush/30 transition" title="Upload or check your GitHub image files">
+      <button onclick="openPhotoModal()" class="flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-full bg-burgundy-light hover:bg-hibiscus text-cream border border-blush/30 transition" title="Preview local photos">
         <i data-lucide="images" class="w-4 h-4"></i>
         <span class="hidden sm:inline">My Photos (10)</span>
       </button>
@@ -254,10 +248,9 @@
   </header>
 
   <!-- ===================================================================== -->
-  <!-- SLIDE 1: HERO COVER (Burgundy Theme + Viola's Portrait + Yay Sticker) -->
+  <!-- SLIDE 1: HERO COVER                                                   -->
   <!-- ===================================================================== -->
   <section id="slide-1" data-slide-index="0" class="slc-slide active-slide relative min-h-[calc(100vh-68px)] bg-burgundy text-cream flex items-center overflow-hidden px-6 md:px-14 py-14">
-    <!-- Decorative Polka Dots & Glows matching PPT -->
     <div class="absolute top-12 left-10 w-6 h-6 rounded-full bg-cream/90 animate-float"></div>
     <div class="absolute top-28 left-1/3 w-3 h-3 rounded-full bg-blush/70"></div>
     <div class="absolute bottom-16 left-20 w-10 h-10 rounded-full bg-cream/15"></div>
@@ -265,7 +258,6 @@
     <div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-hibiscus/15 blur-3xl pointer-events-none"></div>
 
     <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
-      <!-- Left Typography -->
       <div class="lg:col-span-7 space-y-6">
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-burgundy-light border border-blush/30 text-blush text-xs font-semibold tracking-widest uppercase">
           <span class="w-2 h-2 rounded-full bg-hibiscus animate-ping"></span>
@@ -278,7 +270,7 @@
         </h1>
 
         <p class="text-lg sm:text-xl text-cream/85 max-w-xl leading-relaxed">
-          <strong class="text-cream">My Learning Journey</strong> — Reflecting on my Grade 10 EASE & Grade 11 Common Assessments, OSIS leadership at school, lake clean-up volunteering, archery, and national olympiad milestones.
+          <strong class="text-cream">My Learning Journey</strong> — Reflecting on my Grade 10 EASE & Grade 11 Common Assessments, serving as Vice President of OSIS at my school, lake clean-up volunteering, archery, and national olympiad milestones.
         </p>
 
         <div class="flex flex-wrap items-center gap-4 pt-2">
@@ -293,7 +285,6 @@
           </button>
         </div>
 
-        <!-- Quick Stat Pills -->
         <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg">
           <div class="bg-burgundy-card/90 border border-burgundy-border rounded-2xl p-3.5 text-center">
             <div class="font-editorial text-3xl font-bold text-blush">95.0</div>
@@ -305,23 +296,23 @@
           </div>
           <div class="bg-burgundy-card/90 border border-burgundy-border rounded-2xl p-3.5 text-center">
             <div class="font-editorial text-3xl font-bold text-cream">VP OSIS</div>
-            <div class="text-[11px] uppercase tracking-wider text-cream/70 mt-0.5">School Council</div>
+            <div class="text-[11px] uppercase tracking-wider text-cream/70 mt-0.5">At My School</div>
           </div>
         </div>
       </div>
 
-      <!-- Right Portrait (1st Slide MUST have Viola's burgundy hijab photo + medal & fun sticker) -->
+      <!-- Right Portrait -->
       <div class="lg:col-span-5 flex justify-center relative">
         <div class="relative w-72 sm:w-80 md:w-[350px]">
-          <!-- Decorative Offset Frame -->
           <div class="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-tr from-hibiscus via-blush to-slateppt opacity-75 blur-sm"></div>
           <div class="relative rounded-[2rem] overflow-hidden border-4 border-cream shadow-2xl bg-burgundy-card aspect-[3/4]">
             <img
               data-img-key="viola-hero"
-              src="assets/viola-hero.jpg"
+              data-sources="assets/ac3e9bf0-4000-417c-a91f-63a49782ec7c.jpg|assets/viola-hero.jpg|ac3e9bf0-4000-417c-a91f-63a49782ec7c.jpg|viola-hero.jpg"
+              src="assets/ac3e9bf0-4000-417c-a91f-63a49782ec7c.jpg"
               alt="Viola Razita in Burgundy Hijab"
               class="w-full h-full object-cover object-center"
-              onerror="handleImgError(this, 'Viola Portrait (Burgundy Hijab)', 'assets/viola-hero.jpg')"
+              onerror="tryNextSource(this, 'Viola Portrait')"
             />
             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-burgundy via-burgundy/80 to-transparent p-5 text-left">
               <p class="font-editorial text-2xl font-bold text-cream leading-none">Viola Razita Almira Sasongko</p>
@@ -329,729 +320,5 @@
             </div>
           </div>
 
-          <!-- Floating Cute Yay Sticker (Interactive!) -->
-          <button onclick="fireConfetti(); showToast('Woohoo! Welcome to Viola’s SLC! ✨')" class="cute-sticker animate-float absolute -top-6 -left-6 w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-white p-1.5 shadow-xl border-2 border-blush overflow-hidden" title="Click me for confetti!">
-            <img
-              data-img-key="sticker-yay"
-              src="assets/sticker-yay.jpg"
-              alt="Yay Celebration Sticker"
-              class="w-full h-full object-contain rounded-xl"
-              onerror="this.parentElement.innerHTML='<span class=\'text-3xl\'>🙌✨</span>'"
-            />
-          </button>
-
-          <!-- Floating Gold Medal Mini Badge -->
-          <a href="#slide-6" onclick="goToSlide(5)" class="cute-sticker animate-float-delayed absolute -bottom-5 -right-4 bg-cream text-burgundy p-2.5 rounded-2xl shadow-xl border-2 border-hibiscus flex items-center gap-2.5 max-w-[205px]">
-            <img
-              data-img-key="cert-paras-gold"
-              src="assets/cert-paras-gold.jpg"
-              alt="PARAS Gold Medal"
-              class="w-11 h-11 rounded-lg object-cover border border-burgundy/20 shrink-0"
-              onerror="this.style.display='none'"
-            />
-            <div class="text-left leading-tight">
-              <span class="text-[10px] font-extrabold uppercase tracking-wider text-hibiscus block">National Winner</span>
-              <span class="text-xs font-bold text-burgundy">PARAS Gold & COSMII Silver</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 2: WELCOME & PURPOSE + INTERACTIVE AGENDA (Cream + Hibiscus)    -->
-  <!-- ===================================================================== -->
-  <section id="slide-2" data-slide-index="1" class="slc-slide min-h-[calc(100vh-68px)] bg-cream text-burgundy flex items-center px-6 md:px-14 py-16">
-    <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <!-- Left Welcome & Hibiscus Art -->
-      <div class="lg:col-span-5 space-y-5 relative">
-        <div class="relative inline-block">
-          <!-- Large Botanical Hibiscus SVG matching Slide 2 -->
-          <svg class="w-40 h-40 sm:w-48 sm:h-48 drop-shadow-md animate-float" viewBox="0 0 200 200" fill="none">
-            <path d="M100 95 C65 30, 10 45, 32 95 C5 125, 48 175, 90 142 C102 188, 162 178, 152 130 C192 124, 188 62, 138 74 C146 25, 95 20, 100 95 Z" fill="#E04A32"/>
-            <path d="M100 95 C78 52, 42 62, 54 95 C38 114, 65 145, 92 125 C100 155, 138 148, 132 118 C158 114, 154 74, 124 82 C130 50, 96 46, 100 95 Z" fill="#C93822" opacity="0.65"/>
-            <circle cx="100" cy="98" r="14" fill="#63110B"/>
-            <path d="M100 98 Q134 62 162 36" stroke="#F5B841" stroke-width="6" stroke-linecap="round"/>
-            <circle cx="164" cy="34" r="6" fill="#F5B841"/>
-            <circle cx="154" cy="44" r="4.5" fill="#F5B841"/>
-            <circle cx="169" cy="46" r="4" fill="#F5B841"/>
-          </svg>
-
-          <!-- Cute Usagi Thumbs Up Sticker -->
-          <div onclick="showToast('You got this, Viola! 👍✨')" class="cute-sticker absolute -bottom-2 -right-4 w-20 h-20 rounded-full bg-white p-1.5 shadow-lg border-2 border-hibiscus overflow-hidden">
-            <img
-              data-img-key="sticker-thumbsup"
-              src="assets/sticker-thumbsup.png"
-              alt="Usagi Thumbs Up"
-              class="w-full h-full object-contain"
-              onerror="this.parentElement.innerHTML='<span class=\'text-3xl\'>👍🌟</span>'"
-            />
-          </div>
-        </div>
-
-        <h2 class="font-editorial text-5xl sm:text-6xl font-bold text-burgundy leading-tight">
-          Welcome &<br />Purpose
-        </h2>
-        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-hibiscus">
-          Reflecting on My Learning, Celebrating My Growth
-        </p>
-        <p class="text-base sm:text-lg text-burgundy/85 leading-relaxed">
-          Today, I will share my learning journey, reflect on my academic achievements and challenges across Grade 10 and Grade 11, showcase my school leadership and volunteering experiences, and discuss my goals for Semester 2 and university preparation.
-        </p>
-      </div>
-
-      <!-- Right Interactive Conference Roadmap -->
-      <div class="lg:col-span-7 bg-burgundy text-cream rounded-[2rem] p-7 sm:p-10 shadow-2xl border border-burgundy-border relative overflow-hidden">
-        <div class="flex items-center justify-between mb-6">
-          <div>
-            <span class="text-xs uppercase tracking-widest text-blush font-semibold">Interactive Roadmap</span>
-            <h3 class="font-editorial text-3xl sm:text-4xl font-bold text-cream">Today's Conference</h3>
-          </div>
-          <span class="text-xs bg-burgundy-light text-cream/80 px-3 py-1.5 rounded-full border border-cream/15">Click any topic to jump</span>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-          <button onclick="goToSlide(2)" class="group text-left p-4 rounded-2xl bg-burgundy-card hover:bg-hibiscus transition border border-burgundy-border flex items-start gap-3.5">
-            <span class="font-editorial text-2xl font-bold text-blush group-hover:text-cream">01</span>
-            <div>
-              <div class="font-bold text-base text-cream">Introduction & About Me</div>
-              <div class="text-xs text-cream/70 group-hover:text-cream/90 mt-0.5">Who I am, hobbies & archery target</div>
-            </div>
-          </button>
-
-          <button onclick="goToSlide(3)" class="group text-left p-4 rounded-2xl bg-burgundy-card hover:bg-hibiscus transition border border-burgundy-border flex items-start gap-3.5">
-            <span class="font-editorial text-2xl font-bold text-blush group-hover:text-cream">02</span>
-            <div>
-              <div class="font-bold text-base text-cream">Evidence & Academics</div>
-              <div class="text-xs text-cream/70 group-hover:text-cream/90 mt-0.5">G10 EASE 1–4 & G11 CA Analytics</div>
-            </div>
-          </button>
-
-          <button onclick="goToSlide(4)" class="group text-left p-4 rounded-2xl bg-burgundy-card hover:bg-hibiscus transition border border-burgundy-border flex items-start gap-3.5">
-            <span class="font-editorial text-2xl font-bold text-blush group-hover:text-cream">03</span>
-            <div>
-              <div class="font-bold text-base text-cream">Volunteering & Experiences</div>
-              <div class="text-xs text-cream/70 group-hover:text-cream/90 mt-0.5">Lake Clean-up, B.Indo Teater & VP OSIS</div>
-            </div>
-          </button>
-
-          <button onclick="goToSlide(5)" class="group text-left p-4 rounded-2xl bg-burgundy-card hover:bg-hibiscus transition border border-burgundy-border flex items-start gap-3.5">
-            <span class="font-editorial text-2xl font-bold text-blush group-hover:text-cream">04</span>
-            <div>
-              <div class="font-bold text-base text-cream">Medals & Archery Arena</div>
-              <div class="text-xs text-cream/70 group-hover:text-cream/90 mt-0.5">PARAS Gold, COSMII Silver & Archery</div>
-            </div>
-          </button>
-
-          <button onclick="goToSlide(6)" class="group text-left p-4 rounded-2xl bg-burgundy-card hover:bg-hibiscus transition border border-burgundy-border flex items-start gap-3.5">
-            <span class="font-editorial text-2xl font-bold text-blush group-hover:text-cream">05</span>
-            <div>
-              <div class="font-bold text-base text-cream">Strengths & Challenges</div>
-              <div class="text-xs text-cream/70 group-hover:text-cream/90 mt-0.5">Biology strength & beating procrastination</div>
-            </div>
-          </button>
-
-          <button onclick="goToSlide(7)" class="group text-left p-4 rounded-2xl bg-burgundy-card hover:bg-hibiscus transition border border-burgundy-border flex items-start gap-3.5">
-            <span class="font-editorial text-2xl font-bold text-blush group-hover:text-cream">06</span>
-            <div>
-              <div class="font-bold text-base text-cream">Goals & Parent Support</div>
-              <div class="text-xs text-cream/70 group-hover:text-cream/90 mt-0.5">NUS Neuropsychology & Agreed Actions</div>
-            </div>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 3: ABOUT ME (Torn Paper Circle + Polka Dots + Interactive Hobby) -->
-  <!-- ===================================================================== -->
-  <section id="slide-3" data-slide-index="2" class="slc-slide min-h-[calc(100vh-68px)] bg-cream-soft text-burgundy flex items-center px-6 md:px-14 py-16 relative overflow-hidden">
-    <!-- Signature Burgundy Polka Dots from Slide 3 -->
-    <div class="hidden md:block absolute top-14 right-24 w-16 h-16 rounded-full bg-burgundy"></div>
-    <div class="hidden md:block absolute top-8 right-48 w-8 h-8 rounded-full bg-burgundy"></div>
-    <div class="hidden md:block absolute top-28 right-56 w-11 h-11 rounded-full bg-burgundy"></div>
-    <div class="hidden md:block absolute bottom-14 left-16 w-10 h-10 rounded-full bg-burgundy"></div>
-    <div class="hidden md:block absolute bottom-20 left-1/3 w-14 h-14 rounded-full bg-burgundy"></div>
-
-    <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-      <!-- Left Torn-Paper Portrait + Editorial "About Me" Title -->
-      <div class="lg:col-span-5 flex flex-col items-center">
-        <div class="relative w-full max-w-[340px]">
-          <h2 class="font-editorial text-6xl sm:text-7xl font-bold text-burgundy leading-none mb-2 -ml-2">
-            About
-          </h2>
-          <div class="torn-paper-frame w-64 h-64 sm:w-72 sm:h-72 mx-auto overflow-hidden">
-            <img
-              data-img-key="viola-hero"
-              src="assets/viola-hero.jpg"
-              alt="Viola Razita About Me"
-              class="w-full h-full object-cover rounded-full"
-              onerror="handleImgError(this, 'Viola Portrait', 'assets/viola-hero.jpg')"
-            />
-          </div>
-          <h2 class="font-editorial text-6xl sm:text-7xl font-bold text-burgundy leading-none text-right -mt-6 mr-2">
-            Me
-          </h2>
-        </div>
-
-        <!-- Languages Pill Bar from CV -->
-        <div class="mt-6 flex flex-wrap justify-center gap-2">
-          <span class="px-3 py-1 rounded-full text-xs font-bold bg-burgundy text-cream">🇮🇩 Indonesian (Native)</span>
-          <span class="px-3 py-1 rounded-full text-xs font-bold bg-hibiscus text-cream">🇬🇧 English (Fluent)</span>
-          <span class="px-3 py-1 rounded-full text-xs font-bold bg-slateppt text-cream">🇳🇱 Dutch (Conversational)</span>
-          <span class="px-3 py-1 rounded-full text-xs font-bold bg-blush text-burgundy">🇯🇵 Japanese (Beginner)</span>
-        </div>
-      </div>
-
-      <!-- Right Bio + Interactive Archery Hobby Mini-Game -->
-      <div class="lg:col-span-7 space-y-6">
-        <div class="inline-block px-3.5 py-1 rounded-full bg-blush/50 text-burgundy text-xs font-extrabold uppercase tracking-widest">
-          01 • Introduction
-        </div>
-
-        <p class="text-base sm:text-lg text-burgundy/90 leading-relaxed">
-          Hello! I am <strong>Viola Razita Almira Sasongko</strong>, a Grade 11 student studying at <strong>Pribadi Premiere School</strong>. Aside from my studies, I serve as the <strong>Vice President of the Student Council (OSIS)</strong> at my school, which has given me opportunities to lead student initiatives and take on new responsibilities.
-        </p>
-
-        <p class="text-base text-burgundy/80 leading-relaxed">
-          I am deeply fascinated by <strong>Biology</strong> and <strong>Neuropsychology</strong>—especially the brain, human behavior, cognition, and emotions—with an aspiration to pursue <strong>Neuropsychology at the National University of Singapore (NUS)</strong>. In my free time, I love playing <strong>electric guitar solos</strong>, practicing <strong>archery</strong>, reading literature, drawing, and travelling to unfamiliar places.
-        </p>
-
-        <!-- Interactive Hobby & Fun Fact Target Mini-Widget -->
-        <div class="bg-burgundy text-cream rounded-3xl p-6 shadow-xl border border-burgundy-border">
-          <div class="flex flex-col sm:flex-row items-center justify-between gap-5">
-            <div class="space-y-2 flex-1">
-              <div class="flex items-center gap-2">
-                <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-hibiscus text-cream">Interactive Mini-Game</span>
-                <span class="text-xs text-blush font-semibold">Arrows Shot: <strong id="arrowCount">0</strong></span>
-              </div>
-              <h4 class="font-editorial text-2xl font-bold text-cream">Tap the Archery Target to Shoot!</h4>
-              <p id="archeryFactText" class="text-sm text-cream/85 min-h-[42px]">
-                🎯 Click the target on the right to fire an arrow and unlock fun facts about Viola!
-              </p>
-            </div>
-
-            <!-- Clickable Archery Target SVG -->
-            <button onclick="shootArcheryTarget()" class="cute-sticker relative w-28 h-28 shrink-0 rounded-full bg-cream p-1.5 shadow-lg focus:outline-none" title="Shoot an arrow!">
-              <svg id="archeryTargetSvg" class="w-full h-full" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="48" fill="#FAF7DF" stroke="#21060B" stroke-width="2"/>
-                <circle cx="50" cy="50" r="38" fill="#21060B"/>
-                <circle cx="50" cy="50" r="28" fill="#7A8B95"/>
-                <circle cx="50" cy="50" r="18" fill="#E04A32"/>
-                <circle cx="50" cy="50" r="8" fill="#F5B841"/>
-                <!-- Dynamic Arrow Hit Marker -->
-                <g id="arrowHitPin" class="hidden">
-                  <line x1="50" y1="50" x2="82" y2="18" stroke="#21060B" stroke-width="3" stroke-linecap="round"/>
-                  <polygon points="82,18 74,18 82,26" fill="#E04A32"/>
-                </g>
-              </svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 4: ACADEMIC ANALYTICS (G10 EASE 1–4 + G11 CA + Cute Stickers)   -->
-  <!-- ===================================================================== -->
-  <section id="slide-4" data-slide-index="3" class="slc-slide min-h-[calc(100vh-68px)] bg-cream text-burgundy flex items-center px-6 md:px-14 py-16">
-    <div class="max-w-6xl mx-auto w-full space-y-8">
-      <!-- Header Row with Pompompurin Glasses Sticker -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-        <div>
-          <span class="inline-block px-3.5 py-1 rounded-full bg-slateppt/20 text-burgundy text-xs font-extrabold uppercase tracking-widest mb-2">
-            02 • Evidence & Academic Analytics
-          </span>
-          <h2 class="font-editorial text-4xl sm:text-6xl font-bold text-burgundy leading-tight">
-            Academic Growth & Exam Trends
-          </h2>
-          <p class="text-sm sm:text-base text-burgundy/80 max-w-2xl mt-2">
-            Explore my complete <strong>Grade 10 EASE (1–4)</strong> exam progression alongside my current <strong>Grade 11 Common Assessment (CA)</strong> results vs. the Network Average.
-          </p>
-        </div>
-
-        <!-- Interactive Pompompurin Study Buddy Sticker -->
-        <div class="flex items-center gap-3 bg-white px-4 py-2.5 rounded-2xl shadow-md border border-blush">
-          <button onclick="cycleStudyTip()" class="cute-sticker w-14 h-14 rounded-xl overflow-hidden shrink-0" title="Click for study insight!">
-            <img
-              data-img-key="sticker-pompom"
-              src="assets/sticker-pompom.jpg"
-              alt="Pompompurin Glasses Sticker"
-              class="w-full h-full object-contain"
-              onerror="this.parentElement.innerHTML='<span class=\'text-3xl\'>🤓📚</span>'"
-            />
-          </button>
-          <div class="text-xs max-w-[230px]">
-            <span class="font-extrabold text-hibiscus uppercase tracking-wider block">Study Buddy Insight (Tap!)</span>
-            <p id="studyBuddyBubble" class="text-burgundy/90 font-medium mt-0.5">
-              "Biology jumped to 95 in G11 CA 1—way above the 85.7 network average!"
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Interactive Grade Switcher Tabs & Subject Filter -->
-      <div class="bg-white rounded-[2rem] p-6 sm:p-8 shadow-xl border border-burgundy/10">
-        <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-burgundy/10">
-          <!-- Dataset Tabs -->
-          <div class="inline-flex p-1.5 rounded-full bg-cream border border-burgundy/15">
-            <button id="tabG11" onclick="switchAcademicDataset('g11')" class="px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-burgundy text-cream shadow transition">
-              Grade 11 CA (2026/2027)
-            </button>
-            <button id="tabG10" onclick="switchAcademicDataset('g10')" class="px-5 py-2 rounded-full text-xs sm:text-sm font-bold text-burgundy hover:bg-blush/40 transition">
-              Grade 10 EASE 1–4 (2025/2026)
-            </button>
-          </div>
-
-          <!-- Interactive Subject Spotlight Selector -->
-          <div class="flex items-center gap-2">
-            <label for="subjectFocusSelect" class="text-xs font-bold uppercase tracking-wider text-slateppt-dark">Spotlight Subject:</label>
-            <select id="subjectFocusSelect" onchange="updateSubjectSpotlight(this.value)" class="text-xs sm:text-sm font-bold bg-cream text-burgundy px-3.5 py-2 rounded-full border border-burgundy/20 focus:outline-none focus:border-hibiscus">
-              <option value="all">All Subjects Overview</option>
-              <option value="Biology">Biology (Top Strength!)</option>
-              <option value="Bahasa">Bahasa Indonesia</option>
-              <option value="English">English</option>
-              <option value="Religion">Religion</option>
-              <option value="Physics">Physics</option>
-              <option value="Chemistry">Chemistry</option>
-              <option value="Mathematics">Mathematics (G10 Focus Area)</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- Chart + Live Breakdown Grid -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-6">
-          <div class="lg:col-span-8">
-            <div class="relative h-[300px] sm:h-[340px] w-full">
-              <canvas id="academicChart"></canvas>
-            </div>
-          </div>
-
-          <!-- Right Dynamic Reflection Card + Cute Book Stack Sticker -->
-          <div class="lg:col-span-4 space-y-4">
-            <div id="spotlightCard" class="bg-burgundy text-cream rounded-3xl p-6 space-y-4 relative overflow-hidden">
-              <div class="flex items-center justify-between">
-                <span id="spotlightBadge" class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-hibiscus text-cream">
-                  Grade 11 Highlight
-                </span>
-                <img
-                  data-img-key="sticker-books"
-                  src="assets/sticker-books.png"
-                  alt="Cute Book Stack Sticker"
-                  class="cute-sticker w-14 h-14 rounded-xl bg-white p-1 object-contain"
-                  onerror="this.style.display='none'"
-                />
-              </div>
-
-              <h3 id="spotlightTitle" class="font-editorial text-2xl sm:text-3xl font-bold text-cream">
-                Strongest in Biology (95) & Bahasa (88.3)
-              </h3>
-
-              <p id="spotlightDesc" class="text-xs sm:text-sm text-cream/85 leading-relaxed">
-                In Grade 11 Common Assessments, Biology (95 vs 85.7 network avg) and Bahasa Indonesia (88.3 vs 83.3 network avg) lead my performance. My focus for Semester 2 is raising Physics (63.4) and Mathematics consistency through daily problem practice.
-              </p>
-
-              <!-- Mini Score Pills -->
-              <div id="spotlightMetrics" class="grid grid-cols-2 gap-2.5 pt-1">
-                <div class="bg-burgundy-light rounded-xl p-3 border border-cream/10">
-                  <div class="text-[10px] uppercase text-blush font-bold">Biology CA 1</div>
-                  <div class="font-editorial text-2xl font-bold text-cream">95.0 <span class="text-xs font-sans text-emerald-400">▲ +9.3</span></div>
-                </div>
-                <div class="bg-burgundy-light rounded-xl p-3 border border-cream/10">
-                  <div class="text-[10px] uppercase text-blush font-bold">Bahasa Avg</div>
-                  <div class="font-editorial text-2xl font-bold text-cream">88.3 <span class="text-xs font-sans text-emerald-400">▲ +5.0</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 5: VOLUNTEERING & EXPERIENCES (Lake Clean-up + B.Indo Teater)   -->
-  <!-- ===================================================================== -->
-  <section id="slide-5" data-slide-index="4" class="slc-slide min-h-[calc(100vh-68px)] bg-burgundy text-cream flex items-center px-6 md:px-14 py-16">
-    <div class="max-w-6xl mx-auto w-full space-y-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div>
-          <span class="inline-block px-3.5 py-1 rounded-full bg-blush/20 text-blush text-xs font-extrabold uppercase tracking-widest mb-2">
-            Community Impact, School Life & Leadership
-          </span>
-          <h2 class="font-editorial text-4xl sm:text-6xl font-bold text-cream leading-tight">
-            Volunteering & Experiences
-          </h2>
-        </div>
-        <p class="text-sm text-cream/75 max-w-md">
-          Click any photo card to view full-screen details of my lake clean-up volunteering and Grade 10–12 Bahasa Indonesia theater excursion.
-        </p>
-      </div>
-
-      <!-- Photo Showcase Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
-        <!-- Card 1: Lake Clean-Up Volunteering Photo -->
-        <div class="lg:col-span-6 bg-burgundy-card rounded-[2rem] overflow-hidden border border-burgundy-border shadow-2xl flex flex-col">
-          <div onclick="openLightbox('lake-volunteering', 'Lake Clean-Up Volunteering', 'Working together with fellow Pribadi Premiere students to clean up the lake environment—building teamwork and environmental stewardship.')" class="relative h-64 sm:h-72 overflow-hidden cursor-zoom-in group">
-            <img
-              data-img-key="lake-volunteering"
-              src="assets/lake-volunteering.jpg"
-              alt="Viola Volunteering Cleaning Up Lake"
-              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-              onerror="handleImgError(this, 'Lake Volunteering Photo (Red Shirt & Blue Gloves)', 'assets/lake-volunteering.jpg')"
-            />
-            <div class="absolute top-4 left-4 bg-hibiscus text-cream text-xs font-bold px-3.5 py-1.5 rounded-full shadow">
-              🌿 Environmental Volunteering
-            </div>
-            <div class="absolute bottom-3 right-3 bg-burgundy/80 backdrop-blur text-cream text-xs px-3 py-1 rounded-full flex items-center gap-1">
-              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Zoom
-            </div>
-          </div>
-
-          <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
-            <div>
-              <h3 class="font-editorial text-3xl font-bold text-cream">Lake Clean-Up Volunteering</h3>
-              <p class="text-sm text-cream/80 mt-2 leading-relaxed">
-                Participated in a community environmental clean-up around a local lake alongside classmates, as well as charity visits to a local orphanage—learning hands-on empathy, service, and collective responsibility.
-              </p>
-            </div>
-            <div class="flex flex-wrap gap-2 pt-2">
-              <span class="text-xs px-3 py-1 rounded-full bg-burgundy-light text-blush border border-blush/20">Environmental Care</span>
-              <span class="text-xs px-3 py-1 rounded-full bg-burgundy-light text-blush border border-blush/20">Orphanage Visits</span>
-              <span class="text-xs px-3 py-1 rounded-full bg-burgundy-light text-blush border border-blush/20">Community Service</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2: Grade 10–12 Bahasa Indonesia Teater Trip at Taman Ismail Marzuki -->
-        <div class="lg:col-span-6 bg-burgundy-card rounded-[2rem] overflow-hidden border border-burgundy-border shadow-2xl flex flex-col">
-          <div onclick="openLightbox('tim-teater', 'Grade 10–12 Bahasa Indonesia Teater Trip (Taman Ismail Marzuki)', 'Watching a live theater performance together with Grades 10–12 for our Bahasa Indonesia class at Pusat Kesenian Jakarta Taman Ismail Marzuki!')" class="relative h-64 sm:h-72 overflow-hidden cursor-zoom-in group">
-            <img
-              data-img-key="tim-teater"
-              src="assets/tim-teater.jpg"
-              alt="Grades 10-12 Watching Teater for Bahasa Indonesia at Taman Ismail Marzuki"
-              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-              onerror="handleImgError(this, 'G10-12 Teater Field Trip (Taman Ismail Marzuki)', 'assets/tim-teater.jpg')"
-            />
-            <div class="absolute top-4 left-4 bg-slateppt text-cream text-xs font-bold px-3.5 py-1.5 rounded-full shadow">
-              🎭 Bahasa Indonesia Teater & School Life
-            </div>
-            <div class="absolute bottom-3 right-3 bg-burgundy/80 backdrop-blur text-cream text-xs px-3 py-1 rounded-full flex items-center gap-1">
-              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Zoom
-            </div>
-          </div>
-
-          <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
-            <div>
-              <h3 class="font-editorial text-3xl font-bold text-cream">Teater Excursion, VP OSIS & MUN</h3>
-              <p class="text-sm text-cream/80 mt-2 leading-relaxed">
-                From watching live theater together with Grades 10–12 at <strong>Taman Ismail Marzuki</strong> for Bahasa Indonesia, to serving as <strong>Vice President of OSIS at Pribadi Premiere School</strong> and participating in <strong>ISPO</strong> and <strong>Asia Youth International Model United Nations (AYIMUN) Chapter Depok</strong>.
-              </p>
-            </div>
-            <div class="flex flex-wrap gap-2 pt-2">
-              <span class="text-xs px-3 py-1 rounded-full bg-burgundy-light text-blush border border-blush/20">VP OSIS (School)</span>
-              <span class="text-xs px-3 py-1 rounded-full bg-burgundy-light text-blush border border-blush/20">G10–12 B.Indo Teater</span>
-              <span class="text-xs px-3 py-1 rounded-full bg-burgundy-light text-blush border border-blush/20">AYIMUN Depok & ISPO</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 6: HONORS, MEDALS & ARCHERY ARENA (Certificate Photos + Filter) -->
-  <!-- ===================================================================== -->
-  <section id="slide-6" data-slide-index="5" class="slc-slide min-h-[calc(100vh-68px)] bg-cream text-burgundy flex items-center px-6 md:px-14 py-16">
-    <div class="max-w-6xl mx-auto w-full space-y-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div>
-          <span class="inline-block px-3.5 py-1 rounded-full bg-hibiscus/15 text-hibiscus text-xs font-extrabold uppercase tracking-widest mb-2">
-            National Olympiads & Archery
-          </span>
-          <h2 class="font-editorial text-4xl sm:text-6xl font-bold text-burgundy leading-tight">
-            Medals, Certificates & Archery
-          </h2>
-        </div>
-
-        <!-- Category Filter Pills -->
-        <div class="flex flex-wrap gap-2">
-          <button onclick="filterAchievements('all', this)" class="ach-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-burgundy text-cream transition">All (6)</button>
-          <button onclick="filterAchievements('olympiad', this)" class="ach-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-burgundy border border-burgundy/20 hover:bg-blush/30 transition">National Olympiads</button>
-          <button onclick="filterAchievements('archery', this)" class="ach-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-burgundy border border-burgundy/20 hover:bg-blush/30 transition">Archery Tournaments</button>
-        </div>
-      </div>
-
-      <!-- Featured Certificate Photo Cards (PARAS Gold + COSMII Silver) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- PARAS Gold Medal Certificate -->
-        <div data-ach-cat="olympiad" onclick="openLightbox('cert-paras-gold', 'Gold Medal — PARAS National Olympiad 2025 (English)', 'Awarded Peraih Medali Emas (Gold Medal) in English at the West Java Provincial Final of the 2025 National Olympiad organized by Yayasan PARAS.')" class="ach-card medal-shine cursor-zoom-in bg-white rounded-3xl p-5 shadow-lg border-2 border-hibiscus-gold/60 flex flex-col sm:flex-row gap-5 items-center">
-          <div class="w-full sm:w-44 h-44 rounded-2xl overflow-hidden shrink-0 border border-burgundy/10 bg-cream">
-            <img
-              data-img-key="cert-paras-gold"
-              src="assets/cert-paras-gold.jpg"
-              alt="PARAS Gold Medal Certificate"
-              class="w-full h-full object-cover hover:scale-105 transition duration-500"
-              onerror="handleImgError(this, 'PARAS Gold Medal Certificate', 'assets/cert-paras-gold.jpg')"
-            />
-          </div>
-          <div class="space-y-2">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-extrabold">
-              🥇 National Gold Medal
-            </div>
-            <h3 class="font-editorial text-2xl font-bold text-burgundy leading-snug">
-              PARAS English Olympiad 2025
-            </h3>
-            <p class="text-xs text-burgundy/75 leading-relaxed">
-              Peraih Medali Emas (Gold Medalist) — Final Provinsi Jawa Barat Olimpiade Nasional 2025, Bahasa Inggris (Level 5).
-            </p>
-            <span class="inline-block text-[11px] font-bold text-hibiscus">Click to inspect certificate →</span>
-          </div>
-        </div>
-
-        <!-- COSMII 2026 Silver Medal Certificate -->
-        <div data-ach-cat="olympiad" onclick="openLightbox('cert-cosmii-silver', 'Silver Medal — COSMII 2026 (Bahasa Indonesia)', 'Awarded Peraih Perak (Silver Medal) in Bahasa Indonesia Level 5 at the West Java Provincial Final of COSMII 2026 in Bogor.')" class="ach-card medal-shine cursor-zoom-in bg-white rounded-3xl p-5 shadow-lg border-2 border-slateppt/50 flex flex-col sm:flex-row gap-5 items-center">
-          <div class="w-full sm:w-44 h-44 rounded-2xl overflow-hidden shrink-0 border border-burgundy/10 bg-cream">
-            <img
-              data-img-key="cert-cosmii-silver"
-              src="assets/cert-cosmii-silver.jpg"
-              alt="COSMII 2026 Silver Medal Certificate"
-              class="w-full h-full object-cover hover:scale-105 transition duration-500"
-              onerror="handleImgError(this, 'COSMII Silver Medal Certificate', 'assets/cert-cosmii-silver.jpg')"
-            />
-          </div>
-          <div class="space-y-2">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-200 text-slate-800 text-xs font-extrabold">
-              🥈 Provincial Silver Medal
-            </div>
-            <h3 class="font-editorial text-2xl font-bold text-burgundy leading-snug">
-              COSMII Olympiad 2026
-            </h3>
-            <p class="text-xs text-burgundy/75 leading-relaxed">
-              Peraih Perak Bahasa Indonesia (Level 5) — Final Provinsi Jawa Barat COSMII 2026 at Sekolah Taruna Bangsa Sentul, Bogor.
-            </p>
-            <span class="inline-block text-[11px] font-bold text-hibiscus">Click to inspect certificate →</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Additional Olympiads & Archery Competitions Grid -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div data-ach-cat="olympiad" class="ach-card bg-burgundy text-cream p-5 rounded-2xl border border-burgundy-border">
-          <div class="text-2xl mb-2">🥇</div>
-          <h4 class="font-bold text-base text-blush">OSSAN English Olympiad</h4>
-          <p class="text-xs text-cream/80 mt-1">National Gold Medal recipient in English proficiency and analytical comprehension.</p>
-        </div>
-
-        <div data-ach-cat="olympiad" class="ach-card bg-burgundy text-cream p-5 rounded-2xl border border-burgundy-border">
-          <div class="text-2xl mb-2">🏅</div>
-          <h4 class="font-bold text-base text-blush">COSMIC Multi-Subject Medals</h4>
-          <p class="text-xs text-cream/80 mt-1">Earned multiple Bronze & Silver medals across Biology, English, and Indonesian.</p>
-        </div>
-
-        <div data-ach-cat="olympiad" class="ach-card bg-burgundy text-cream p-5 rounded-2xl border border-burgundy-border">
-          <div class="text-2xl mb-2">📐</div>
-          <h4 class="font-bold text-base text-blush">EMC National Finalist</h4>
-          <p class="text-xs text-cream/80 mt-1">Qualified for the national level of the English Mathematics Competition (EMC).</p>
-        </div>
-
-        <div data-ach-cat="archery" class="ach-card bg-hibiscus text-cream p-5 rounded-2xl shadow-md">
-          <div class="text-2xl mb-2">🏹</div>
-          <h4 class="font-bold text-base text-cream">Competitive Archery</h4>
-          <p class="text-xs text-cream/90 mt-1">Competed in numerous archery tournaments—training focus, composure under pressure, and precision.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 7: STRENGTHS & CHALLENGES (Thinking Sticker -> Action Toggle)   -->
-  <!-- ===================================================================== -->
-  <section id="slide-7" data-slide-index="6" class="slc-slide min-h-[calc(100vh-68px)] bg-cream-soft text-burgundy flex items-center px-6 md:px-14 py-16">
-    <div class="max-w-6xl mx-auto w-full space-y-10">
-      <div class="text-center max-w-2xl mx-auto space-y-3">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-blush/50 text-burgundy text-xs font-extrabold uppercase tracking-widest">
-          03 • Self-Reflection
-        </span>
-        <h2 class="font-editorial text-5xl sm:text-6xl font-bold text-burgundy">
-          My Strengths & Challenges
-        </h2>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
-        <!-- Left: My Strengths -->
-        <div class="bg-white rounded-[2rem] p-8 shadow-xl border-2 border-slateppt/40 flex flex-col justify-between space-y-6">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="px-4 py-1.5 rounded-full bg-slateppt text-cream text-xs font-extrabold uppercase tracking-wider">
-                My Strengths
-              </span>
-              <span class="text-2xl">🧬✨</span>
-            </div>
-
-            <h3 class="font-editorial text-3xl sm:text-4xl font-bold text-burgundy">
-              Adaptable, Empathetic & Strong in Biology
-            </h3>
-
-            <p class="text-sm sm:text-base text-burgundy/85 leading-relaxed">
-              I consider myself a flexible and understanding person who can adapt to different situations and appreciate other people's perspectives. I enjoy collaborating with peers and adjusting to new ways of thinking. Academically, <strong>Biology</strong> (95 average) is my strongest subject, fueling my passion for <strong>Neuropsychology</strong>.
-            </p>
-          </div>
-
-          <div class="flex flex-wrap gap-2 pt-2">
-            <span class="px-3.5 py-1.5 rounded-full bg-cream text-burgundy text-xs font-bold border border-burgundy/15">Adaptability</span>
-            <span class="px-3.5 py-1.5 rounded-full bg-cream text-burgundy text-xs font-bold border border-burgundy/15">Empathy & Listening</span>
-            <span class="px-3.5 py-1.5 rounded-full bg-cream text-burgundy text-xs font-bold border border-burgundy/15">Biology & Research</span>
-            <span class="px-3.5 py-1.5 rounded-full bg-cream text-burgundy text-xs font-bold border border-burgundy/15">Teamwork</span>
-          </div>
-        </div>
-
-        <!-- Right: My Challenges + Interactive Thinking Sticker Flip -->
-        <div class="bg-burgundy text-cream rounded-[2rem] p-8 shadow-xl border border-burgundy-border flex flex-col justify-between space-y-6 relative overflow-hidden">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between gap-3">
-              <span class="px-4 py-1.5 rounded-full bg-hibiscus text-cream text-xs font-extrabold uppercase tracking-wider">
-                My Challenges
-              </span>
-
-              <!-- Interactive Thinking Sticker -->
-              <div class="flex items-center gap-2 bg-white/95 text-burgundy px-3 py-1.5 rounded-2xl shadow">
-                <img
-                  id="challengeStickerImg"
-                  data-img-key="sticker-thinking"
-                  src="assets/sticker-thinking.png"
-                  alt="Thinking Sticker"
-                  class="w-11 h-11 object-contain"
-                  onerror="this.style.display='none'"
-                />
-                <span id="challengeStickerLabel" class="text-[11px] font-extrabold pr-1">Hmm... how do I fix this?</span>
-              </div>
-            </div>
-
-            <h3 class="font-editorial text-3xl sm:text-4xl font-bold text-blush">
-              Overcoming Procrastination & Time Management
-            </h3>
-
-            <p id="challengeBodyText" class="text-sm sm:text-base text-cream/85 leading-relaxed">
-              One of my biggest challenges is procrastinating when studying and managing my time effectively—especially when balancing Grade 11 coursework, OSIS responsibilities, and competitions. I want to build stronger daily discipline and stay focused instead of putting tasks off.
-            </p>
-          </div>
-
-          <!-- Interactive Toggle Button: Challenge vs Solution Plan -->
-          <div class="pt-2">
-            <button id="toggleActionPlanBtn" onclick="toggleChallengeSolution()" class="w-full py-3.5 px-5 rounded-2xl bg-cream text-burgundy hover:bg-blush font-bold text-sm transition flex items-center justify-center gap-2 shadow-md">
-              <span>Reveal My Semester 2 Action Plan</span>
-              <i data-lucide="sparkles" class="w-4 h-4 text-hibiscus"></i>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 8: MY GOALS & PARENT SUPPORT (PPT Striped Banner + Checklist)   -->
-  <!-- ===================================================================== -->
-  <section id="slide-8" data-slide-index="7" class="slc-slide min-h-[calc(100vh-68px)] bg-burgundy text-cream flex flex-col justify-between">
-    <!-- Top Section: My Goals (Matching Slide 6 of PPT) -->
-    <div class="max-w-6xl mx-auto w-full px-6 md:px-14 pt-12 pb-8 space-y-8">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div class="inline-block bg-slateppt text-cream px-8 py-3 rounded-full shadow-lg">
-          <h2 class="font-editorial text-4xl sm:text-5xl font-bold tracking-tight">My Goals</h2>
-        </div>
-        <p class="text-sm text-blush font-medium max-w-md">
-          Click the checkboxes below during our conference to lock in our agreed Semester 2 & university prep commitments!
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- Goal 1: Academic Goal -->
-        <div class="bg-burgundy-card border border-burgundy-border rounded-3xl p-6 space-y-3">
-          <span class="inline-block px-4 py-1.5 rounded-full bg-blush text-burgundy text-xs font-extrabold">
-            1. Academic Goal
-          </span>
-          <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-cream">
-            Strengthen Mathematics & Physics While Sustaining Biology
-          </h3>
-          <p class="text-sm text-cream/85 leading-relaxed">
-            Maintain strong academic performance across all subjects and achieve better results in challenging subjects—especially <strong>Mathematics</strong> and <strong>Physics</strong>—through consistent practice problems and concept review.
-          </p>
-        </div>
-
-        <!-- Goal 2: Learning Habit & Personal Development -->
-        <div class="bg-burgundy-card border border-burgundy-border rounded-3xl p-6 space-y-3">
-          <span class="inline-block px-4 py-1.5 rounded-full bg-blush text-burgundy text-xs font-extrabold">
-            2. Learning Habit & University Prep Goals
-          </span>
-          <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-cream">
-            Beat Procrastination & Prepare for NUS Neuropsychology
-          </h3>
-          <p class="text-sm text-cream/85 leading-relaxed">
-            Reduce procrastination and unnecessary screen time by following a consistent study schedule, balancing OSIS leadership at school, and gradually preparing for <strong>IELTS, SAT, and my Neuropsychology portfolio</strong> for the <strong>National University of Singapore (NUS)</strong>.
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Signature PPT Slate-Blue & Blush Striped Divider -->
-    <div class="ppt-stripes shrink-0" aria-hidden="true"></div>
-
-    <!-- Bottom Section: Parent Support, Questions & Agreed Actions (Cream) -->
-    <div class="bg-cream text-burgundy px-6 md:px-14 py-10 flex-1 flex items-center">
-      <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-6 space-y-3">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-hibiscus/15 text-hibiscus text-xs font-extrabold uppercase tracking-widest">
-            05 & 06 • Parent Partnership
-          </span>
-          <h3 class="font-editorial text-3xl sm:text-4xl font-bold text-burgundy">
-            Parents Support & Discussion
-          </h3>
-          <p class="text-sm sm:text-base text-burgundy/85 leading-relaxed">
-            I hope to receive continued encouragement and guidance from my parents as I explore future university pathways in <strong>Neuropsychology (NUS)</strong>, plan my <strong>IELTS & SAT</strong> timeline, and make the most of my remaining time in high school.
-          </p>
-        </div>
-
-        <!-- Interactive Agreed Actions Checklist -->
-        <div class="lg:col-span-6 bg-white rounded-3xl p-6 shadow-lg border border-burgundy/15 space-y-3">
-          <div class="flex items-center justify-between">
-            <h4 class="font-editorial text-2xl font-bold text-burgundy">Agreed Actions Checklist</h4>
-            <span id="agreedProgress" class="text-xs font-extrabold px-3 py-1 rounded-full bg-burgundy text-cream">0 / 4 Agreed</span>
-          </div>
-
-          <label class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-cream cursor-pointer transition">
-            <input type="checkbox" onchange="updateAgreedCount()" class="agreed-cb mt-1 w-4 h-4 accent-hibiscus rounded" />
-            <span class="text-xs sm:text-sm font-medium text-burgundy">Follow a daily structured study schedule & reduce unnecessary screen time.</span>
-          </label>
-
-          <label class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-cream cursor-pointer transition">
-            <input type="checkbox" onchange="updateAgreedCount()" class="agreed-cb mt-1 w-4 h-4 accent-hibiscus rounded" />
-            <span class="text-xs sm:text-sm font-medium text-burgundy">Dedicate extra weekly practice blocks for Mathematics and Physics.</span>
-          </label>
-
-          <label class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-cream cursor-pointer transition">
-            <input type="checkbox" onchange="updateAgreedCount()" class="agreed-cb mt-1 w-4 h-4 accent-hibiscus rounded" />
-            <span class="text-xs sm:text-sm font-medium text-burgundy">Begin gradual preparation for IELTS, SAT, and NUS Neuropsychology requirements.</span>
-          </label>
-
-          <label class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-cream cursor-pointer transition">
-            <input type="checkbox" onchange="updateAgreedCount()" class="agreed-cb mt-1 w-4 h-4 accent-hibiscus rounded" />
-            <span class="text-xs sm:text-sm font-medium text-burgundy">Monthly check-in with parents on academic progress, OSIS, and wellbeing.</span>
-          </label>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- SLIDE 9: CLOSING THANK YOU (Deep Burgundy + Hibiscus + Cute Sticker)  -->
-  <!-- ===================================================================== -->
-  <section id="slide-9" data-slide-index="8" class="slc-slide min-h-[calc(100vh-68px)] bg-burgundy text-cream flex items-center justify-center px-6 md:px-14 py-16 relative overflow-hidden text-center">
-    <div class="absolute top-12 left-16 w-8 h-8 rounded-full bg-blush/30 animate-float"></div>
-    <div class="absolute bottom-14 right-20 w-12 h-12 rounded-full bg-hibiscus/30 animate-float-delayed"></div>
-
-    <div class="max-w-3xl mx-auto space-y-6 relative z-10">
-      <div class="flex justify-center">
-        <button onclick="fireConf
+          <!-- Floating Cute Yay Sticker -->
+          <button onclick="fireConfetti(); showToast('Woohoo! Welcome to Viola’s SLC! ✨')" class="cute-sticker animate-float absolute -top-6 -left-6 w-20 h-20 sm:w-24 sm:h
